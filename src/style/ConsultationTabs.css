@@ -1,0 +1,164 @@
+.consult-section {
+  background: #FFF7E2;
+  padding: 60px 0;
+  text-align: center;
+}
+
+.tabs-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 40px;
+}
+
+/* Tab styles */
+.tab-btn {
+  padding: 13px 24px;
+  font-size: 20px;
+  border-radius: 8px;
+  border: 1px solid #b4c7a2;
+  background: transparent;
+  cursor: pointer;
+  transition: 0.25s ease;
+  color: #3A643C;
+}
+
+.tab-btn.active {
+  background: #3A643C;
+  color: #fff;
+  border-color: #3A643C;
+}
+
+//* IMAGE SLIDER FULL WIDTH */
+.image-wrapper {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Slide out to the left */
+.slide-out {
+  animation: slideOut 0.35s forwards ease-in;
+}
+
+/* Slide in from right */
+.slide-in {
+  animation: slideIn 0.35s forwards ease-out;
+}
+
+@keyframes slideOut {
+  0% { transform: translateX(0); opacity: 1; }
+  100% { transform: translateX(-100%); opacity: 0; }
+}
+
+@keyframes slideIn {
+  0% { transform: translateX(100%); opacity: 0; }
+  100% { transform: translateX(0); opacity: 1; }
+}
+
+/* The big combined image */
+.big-image {
+  width: 100%;
+  max-width: 1280px;
+  border-radius: 12px;
+}
+
+/* Join button */
+.join-btn {
+  margin-top: 30px;
+  padding: 14px 40px;
+  background: #3A643C;
+  color: #fff;
+  font-size: 20px;
+  border-radius: 10px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+.join-btn:hover {
+  background: #3A643C;
+}
+/* ------------------------------ */
+/* RESPONSIVE — TABLET (max 1024) */
+/* ------------------------------ */
+@media (max-width: 1024px) {
+  .tabs-wrapper {
+    gap: 10px;
+  }
+
+  .tab-btn {
+    font-size: 18px;
+    padding: 12px 20px;
+  }
+
+  .big-image {
+    max-width: 900px;
+  }
+
+  .join-btn {
+    font-size: 18px;
+    padding: 12px 32px;
+  }
+}
+
+/* ------------------------------ */
+/* RESPONSIVE — MOBILE (max 768)  */
+/* ------------------------------ */
+@media (max-width: 768px) {
+  .consult-section {
+    padding: 40px 0;
+  }
+
+  .tabs-wrapper {
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 0 15px;
+  }
+
+  .tab-btn {
+    font-size: 16px;
+    padding: 10px 18px;
+  }
+
+  .image-wrapper {
+    padding: 0 15px;
+  }
+  .big-image {
+    width: 100%;
+    max-width: 100%;
+    border-radius: 10px;
+  }
+
+  .join-btn {
+    font-size: 16px;
+    padding: 12px 28px;
+  }
+}
+
+/* ------------------------------ */
+/* RESPONSIVE — SMALL MOBILE (max 480) */
+/* ------------------------------ */
+@media (max-width: 480px) {
+  .tabs-wrapper {
+    gap: 8px;
+  }
+
+  .tab-btn {
+    font-size: 14px;
+    padding: 8px 14px;
+    border-radius: 6px;
+  }
+
+  .big-image {
+    border-radius: 8px;
+  }
+
+  .join-btn {
+    font-size: 15px;
+    padding: 10px 24px;
+  }
+}
